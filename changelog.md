@@ -14,3 +14,4 @@
 # Add bulk delete
 # Add undo last action
 # Add data backup function
+# Add data restore function
