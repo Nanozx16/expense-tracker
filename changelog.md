@@ -8,3 +8,4 @@
 # Add expense tags
 # Add filter by tag
 # Add multi-currency support
+# Add currency conversion
