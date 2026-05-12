@@ -12,3 +12,4 @@
 # Add dark mode for charts
 # Add expense notes editing
 # Add bulk delete
+# Add undo last action
