@@ -10,3 +10,4 @@
 # Add multi-currency support
 # Add currency conversion
 # Add dark mode for charts
+# Add expense notes editing
