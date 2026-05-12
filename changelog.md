@@ -19,3 +19,4 @@
 # Add color coding by category
 # Add weekly summary
 # Fix date parsing edge case
+# Optimize large dataset loading
