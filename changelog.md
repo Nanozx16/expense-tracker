@@ -5,3 +5,4 @@
 # Add top spending categories
 # Add daily average calculation
 # Add spending streak tracker
+# Add expense tags
