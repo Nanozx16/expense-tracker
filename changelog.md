@@ -11,3 +11,4 @@
 # Add currency conversion
 # Add dark mode for charts
 # Add expense notes editing
+# Add bulk delete
