@@ -6,3 +6,4 @@
 # Add daily average calculation
 # Add spending streak tracker
 # Add expense tags
+# Add filter by tag
