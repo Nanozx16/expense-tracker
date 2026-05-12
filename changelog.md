@@ -15,3 +15,4 @@
 # Add undo last action
 # Add data backup function
 # Add data restore function
+# Improve table formatting
