@@ -18,3 +18,4 @@
 # Improve table formatting
 # Add color coding by category
 # Add weekly summary
+# Fix date parsing edge case
