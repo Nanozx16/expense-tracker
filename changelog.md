@@ -3,3 +3,4 @@
 # Add sort by amount
 # Add sort by date
 # Add top spending categories
+# Add daily average calculation
