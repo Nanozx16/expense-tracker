@@ -16,3 +16,4 @@
 # Add data backup function
 # Add data restore function
 # Improve table formatting
+# Add color coding by category
