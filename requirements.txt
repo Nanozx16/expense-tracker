@@ -1,0 +1,5 @@
+pandas
+matplotlib
+tabulate
+colorama
+python-dateutil
